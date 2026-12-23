@@ -1,3 +1,4 @@
+
 # OpenAI Guardrails: TypeScript (Preview)
 
 Add configurable input and output checks to your OpenAI applications. Guardrails wraps the OpenAI JavaScript/TypeScript client and supports `responses.create()` and `chat.completions.create()`, with integrations for Azure OpenAI and the Agents SDK.
